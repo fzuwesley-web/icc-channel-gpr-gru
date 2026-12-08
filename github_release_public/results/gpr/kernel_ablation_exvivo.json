@@ -1,0 +1,35 @@
+{
+ "A. product, ESS+RBF(t) (this work)": {
+  "lml": 4720.371778685496,
+  "n_hyper": 6,
+  "at_bound": 0,
+  "rmse_insample": 0.0017812484039333618,
+  "rmse_block": 0.09908701842103448,
+  "r2dem_block": 0.9929585156465299,
+  "cov95_block": 67.80000000000001,
+  "secs": 350.9522809580085,
+  "kernel": "Sliced(dim=0, RBF(length_scale=0.129)) * Sliced(dim=1, 1.7**2 * ExpSineSquared(length_scale=2.14, periodicity=1)) + Sliced(dim=1, 0.0469**2 * RBF(length_scale=0.128)) + WhiteKernel(noise_level=2.26e-05)"
+ },
+ "C. product, RBF(t) only": {
+  "lml": 3896.6019395876738,
+  "n_hyper": 3,
+  "at_bound": 0,
+  "rmse_insample": 0.001361100017568384,
+  "rmse_block": 0.9397040949535448,
+  "r2dem_block": 0.21501329539101255,
+  "cov95_block": 81.39999999999999,
+  "secs": 38.20226900000125,
+  "kernel": "Sliced(dim=0, RBF(length_scale=0.118)) * Sliced(dim=1, 0.708**2 * RBF(length_scale=0.173)) + WhiteKernel(noise_level=2.26e-05)"
+ },
+ "E. product, ESS+Matern (first revision)": {
+  "lml": 4618.526648389732,
+  "n_hyper": 6,
+  "at_bound": 0,
+  "rmse_insample": 0.0017626414065925,
+  "rmse_block": 0.10643831157513936,
+  "r2dem_block": 0.9929626650863771,
+  "cov95_block": 72.6,
+  "secs": 309.1625355000142,
+  "kernel": "Sliced(dim=0, RBF(length_scale=0.131)) * Sliced(dim=1, 1.93**2 * ExpSineSquared(length_scale=2.27, periodicity=1)) + Sliced(dim=1, 0.064**2 * Matern(length_scale=0.374, nu=1.5)) + WhiteKernel(noise_level=2.26e-05)"
+ }
+}

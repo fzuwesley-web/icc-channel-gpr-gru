@@ -1,0 +1,6 @@
+[字体] 已选用中文字体: PingFang SC
+[MeanFn] polynomial order 3 (LOO RMSE 0.0897 dB, R^2 0.982468), residual per-freq mean |max| = 0.1529 dB
+[A. product, ESS+Matern (this work)] LML=   4618.5 p=6 bound=0 block RMSE=0.1064 R2dem=+0.9930 (309s)
+[G. product, ESS+RBF(t)] LML=   4720.4 p=6 bound=0 block RMSE=0.0991 R2dem=+0.9930 (351s)
+[D. product, RBF(t) only] LML=   3896.6 p=3 bound=0 block RMSE=0.9397 R2dem=+0.2150 (38s)
+ABLATION DONE
